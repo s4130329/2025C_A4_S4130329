@@ -1,0 +1,45 @@
+<%- include('partials/header') %>
+
+<h2>Composing Reading List</h2>
+<% if (cartBooks.length > 0) { %>
+    <ul>
+        <% cartBooks.forEach(book => { %>
+            <li>
+                <%= book.title %> by <%= book.author.name %>
+                <form action="/cart/remove/<%= book._id %>" method="POST" style="display:inline;">
+                    <button type="submit">Remove</button>
+                </form>
+            </li>
+        <% }) %>
+    </ul>
+    
+    <form action="/readinglist" method="POST" style="margin-top: 10px;">
+        <input type="text" name="name" placeholder="Reading List Name" required>
+        <button type="submit" style="background-color: green; color: white;">Save Reading List</button>
+    </form>
+<% } else { %>
+    <p>Your reading list cart is empty. <a href="/">Go browse books</a>.</p>
+<% } %>
+
+<hr>
+
+<h2>Current Reading Lists</h2>
+<% if (savedLists.length > 0) { %>
+    <% savedLists.forEach(list => { %>
+        <div class="list-item" style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+            <h3><%= list.name %></h3>
+            <ul>
+                <% list.books.forEach(book => { %>
+                    <li><%= book.title %></li>
+                <% }) %>
+            </ul>
+            <form action="/readinglist/delete/<%= list._id %>" method="POST">
+                <button type="submit" style="background-color: red; color: white;">Delete</button>
+            </form>
+        </div>
+    <% }) %>
+<% } else { %>
+    <p>No saved reading lists.</p>
+<% } %>
+
+<%- include('partials/footer') %>

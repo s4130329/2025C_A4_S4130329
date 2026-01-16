@@ -1,0 +1,154 @@
+[
+  {
+    "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+    "author": "C.S. Lewis",
+    "year": 1950,
+    "image": "https://images.pexels.com/photos/159778/books-reading-series-narnia-159778.jpeg",
+    "category": "LITERATURE",
+    "description": "The most famous of Lewis's children's fantasies, centering on four siblings who discover a magical land through a wardrobe."
+  },
+  {
+    "title": "The Silver Chair",
+    "author": "C.S. Lewis",
+    "year": 1953,
+    "image": "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg",
+    "category": "LITERATURE",
+    "description": "Eustace Scrubb and Jill Pole travel to the underworld to rescue Prince Rilian, the lost heir to the throne of Narnia."
+  },
+  {
+    "title": "The Problem of Pain",
+    "author": "C.S. Lewis",
+    "year": 1940,
+    "image": "https://images.pexels.com/photos/2041540/pexels-photo-2041540.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "A profound theological and philosophical investigation into why a good God allows suffering and evil."
+  },
+  {
+    "title": "A Grief Observed",
+    "author": "C.S. Lewis",
+    "year": 1961,
+    "image": "https://images.pexels.com/photos/3758105/pexels-photo-3758105.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "A deeply personal and raw reflection on the experience of loss and the struggle of faith in the face of death."
+  },
+  {
+    "title": "The Two Towers",
+    "author": "J.R.R. Tolkien",
+    "year": 1954,
+    "image": "https://images.pexels.com/photos/17856788/pexels-photo-17856788.jpeg",
+    "category": "LITERATURE",
+    "description": "The second volume of the Lord of the Rings trilogy, following the splintered fellowship across Rohan and Mordor."
+  },
+  {
+    "title": "The Return of the King",
+    "author": "J.R.R. Tolkien",
+    "year": 1955,
+    "image": "https://images.pexels.com/photos/414612/pexels-photo-414612.jpeg",
+    "category": "LITERATURE",
+    "description": "The epic conclusion of the quest to destroy the One Ring, culminating in the battle for Gondor."
+  },
+  {
+    "title": "Unfinished Tales",
+    "author": "J.R.R. Tolkien",
+    "year": 1980,
+    "image": "https://images.pexels.com/photos/2773601/pexels-photo-2773601.jpeg",
+    "category": "LITERATURE",
+    "description": "A collection of narratives ranging in time from the Elder Days of Middle-earth to the end of the War of the Ring."
+  },
+  {
+    "title": "The Letters of J.R.R. Tolkien",
+    "author": "J.R.R. Tolkien",
+    "year": 1981,
+    "image": "https://images.pexels.com/photos/159711/books-bookstore-book-reading-159711.jpeg",
+    "category": "NON-FICTION",
+    "description": "A revealing look at Tolkien's personal thoughts on his legendarium, his faith, and the writing process."
+  },
+  {
+    "title": "Practical Theology",
+    "author": "Peter Kreeft",
+    "year": 2014,
+    "image": "https://images.pexels.com/photos/2041540/pexels-photo-2041540.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "A collection of short, pithy articles providing philosophical and theological answers to modern questions."
+  },
+  {
+    "title": "The Journey",
+    "author": "Peter Kreeft",
+    "year": 1996,
+    "image": "https://images.pexels.com/photos/256417/pexels-photo-256417.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "A Socratic dialogue that leads the reader on an intellectual journey toward the meaning of life."
+  },
+  {
+    "title": "Fundamentals of the Faith",
+    "author": "Peter Kreeft",
+    "year": 1988,
+    "image": "https://images.pexels.com/photos/2041540/pexels-photo-2041540.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "A systematic look at the core beliefs of Christianity, intended for both seekers and believers."
+  },
+  {
+    "title": "The Gorgias",
+    "author": "Plato",
+    "year": -380,
+    "image": "https://images.pexels.com/photos/207684/pexels-photo-207684.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "A dialogue exploring the nature of rhetoric, art, power, and the difference between belief and knowledge."
+  },
+  {
+    "title": "Phaedo",
+    "author": "Plato",
+    "year": -360,
+    "image": "https://images.pexels.com/photos/39517/rose-flower-blossom-bloom-39517.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "Recounts the final hours of Socrates, exploring the immortality of the soul and the nature of the afterlife."
+  },
+  {
+    "title": "The Apology of Socrates",
+    "author": "Plato",
+    "year": -399,
+    "image": "https://images.pexels.com/photos/26887007/pexels-photo-26887007.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "Socrates' defense during his trial in Athens, detailing his philosophical mission and commitment to truth."
+  },
+  {
+    "title": "Physics",
+    "author": "Aristotle",
+    "year": -350,
+    "image": "https://images.pexels.com/photos/374016/pexels-photo-374016.jpeg",
+    "category": "SCIENCE",
+    "description": "A foundational work in Western science that categorizes types of change, time, space, and motion."
+  },
+  {
+    "title": "Metaphysics",
+    "author": "Aristotle",
+    "year": -330,
+    "image": "https://images.pexels.com/photos/270366/pexels-photo-270366.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "Aristotle's 'First Philosophy,' investigating the nature of existence, substance, and causality."
+  },
+  {
+    "title": "Poetics",
+    "author": "Aristotle",
+    "year": -335,
+    "image": "https://images.pexels.com/photos/267569/pexels-photo-267569.jpeg",
+    "category": "ARTS",
+    "description": "The earliest surviving work of dramatic theory, offering a systematic account of tragedy and aesthetics."
+  },
+  {
+    "title": "The Everlasting Man",
+    "author": "G.K. Chesterton",
+    "year": 1925,
+    "image": "https://images.pexels.com/photos/2041540/pexels-photo-2041540.jpeg",
+    "category": "HISTORY",
+    "description": "A spiritual history of the world, outlining the uniqueness of human nature and the Christian story."
+  },
+  {
+    "title": "Orthodoxy",
+    "author": "G.K. Chesterton",
+    "year": 1908,
+    "image": "https://images.pexels.com/photos/2041540/pexels-photo-2041540.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "A spiritual autobiography that defends Christian orthodoxy through paradox and wonder."
+  }
+]

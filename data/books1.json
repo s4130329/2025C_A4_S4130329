@@ -1,0 +1,106 @@
+[
+  {
+    "title": "Socratic Logic",
+    "author": "Peter Kreeft",
+    "year": 1990,
+    "image": "https://images.pexels.com/photos/26887007/pexels-photo-26887007.jpeg",
+    "category": "TEXTBOOK",
+    "description": "A comprehensive textbook on Aristotelian and Socratic logic, designed for students to master the principles of classical argumentation."
+  },
+  {
+    "title": "The Philosophy of Tolkien",
+    "author": "Peter Kreeft",
+    "year": 2005,
+    "image": "https://images.pexels.com/photos/14505030/pexels-photo-14505030.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "Explores the worldview and philosophical foundations of Middle-earth and its creator."
+  },
+  {
+    "title": "Summa of the Summa",
+    "author": "Peter Kreeft",
+    "year": 1990,
+    "image": "https://images.pexels.com/photos/2041540/pexels-photo-2041540.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "An essential primer on the thought of Thomas Aquinas, making complex medieval philosophy accessible to modern students."
+  },
+  {
+    "title": "The Screwtape Letters",
+    "author": "C.S. Lewis",
+    "year": 1942,
+    "image": "https://images.pexels.com/photos/6979928/pexels-photo-6979928.jpeg",
+    "category": "LITERATURE",
+    "description": "A satirical work consisting of letters from a senior demon to his nephew on the art of temptation."
+  },
+  {
+    "title": "Mere Christianity",
+    "author": "C.S. Lewis",
+    "year": 1952,
+    "image": "https://images.pexels.com/photos/2041540/pexels-photo-2041540.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "A classic exploration of Christian ethics and the logical foundations of the faith."
+  },
+  {
+    "title": "The Great Divorce",
+    "author": "C.S. Lewis",
+    "year": 1945,
+    "image": "https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg",
+    "category": "LITERATURE",
+    "description": "An allegorical tale about a bus ride from Hell to Heaven, exploring the nature of choice and desire."
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "year": 1937,
+    "image": "https://images.pexels.com/photos/2259917/pexels-photo-2259917.jpeg",
+    "category": "LITERATURE",
+    "description": "The prelude to The Lord of the Rings, following Bilbo Baggins on a quest to reclaim a dragon's hoard."
+  },
+  {
+    "title": "The Fellowship of the Ring",
+    "author": "J.R.R. Tolkien",
+    "year": 1954,
+    "image": "https://images.pexels.com/photos/414612/pexels-photo-414612.jpeg",
+    "category": "LITERATURE",
+    "description": "The first volume of the epic high-fantasy masterpiece concerning the struggle for Middle-earth."
+  },
+  {
+    "title": "The Silmarillion",
+    "author": "J.R.R. Tolkien",
+    "year": 1977,
+    "image": "https://images.pexels.com/photos/2041540/pexels-photo-2041540.jpeg",
+    "category": "LITERATURE",
+    "description": "The foundational mythos and ancient history of the world of Middle-earth and its creation."
+  },
+  {
+    "title": "The Republic",
+    "author": "Plato",
+    "year": -375,
+    "image": "https://images.pexels.com/photos/159862/art-school-of-athens-raphael-italian-painter-fresco-159862.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "A foundational Socratic dialogue concerning justice, the ideal state, and the allegory of the cave."
+  },
+  {
+    "title": "The Symposium",
+    "author": "Plato",
+    "year": -385,
+    "image": "https://images.pexels.com/photos/159862/art-school-of-athens-raphael-italian-painter-fresco-159862.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "A philosophical dialogue exploring the nature, origin, and purpose of love."
+  },
+  {
+    "title": "Nicomachean Ethics",
+    "author": "Aristotle",
+    "year": -340,
+    "image": "https://images.pexels.com/photos/267569/pexels-photo-267569.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "A fundamental text on virtue ethics, exploring the path to human flourishing (eudaimonia)."
+  },
+  {
+    "title": "Politics",
+    "author": "Aristotle",
+    "year": -330,
+    "image": "https://images.pexels.com/photos/374820/pexels-photo-374820.jpeg",
+    "category": "PHILOSOPHY",
+    "description": "An investigation into the nature of the city-state and the various forms of government."
+  }
+]
